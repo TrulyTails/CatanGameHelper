@@ -15,7 +15,7 @@
 
 
     Private Sub Home_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-
+        Me.DoubleBuffered = True
     End Sub
 
     Private Sub PictureBox1_Click(sender As Object, e As EventArgs)
