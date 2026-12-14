@@ -74,17 +74,17 @@ Partial Class GamePage
         lblWhitePlayer.TabIndex = 8
         lblWhitePlayer.Text = "Label4"
         ' 
-        ' Form1
+        ' GamePage
         ' 
-        AutoScaleDimensions = New SizeF(8.0F, 20.0F)
+        AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        ClientSize = New Size(1273, 770)
         Controls.Add(lblWhitePlayer)
         Controls.Add(lblOrangePlayer)
         Controls.Add(lblBluePlayer)
         Controls.Add(lblRedPlayer)
         Controls.Add(Button1)
-        Name = "Form1"
+        Name = "GamePage"
         Text = "Form1"
         ResumeLayout(False)
         PerformLayout()
