@@ -101,7 +101,7 @@ Partial Class GamePage
         ' 
         ' picBrick
         ' 
-        picBrick.Image = My.Resources.Resources.brick_card
+        picBrick.Image = CType(resources.GetObject("picBrick.Image"), Image)
         picBrick.Location = New Point(309, 360)
         picBrick.Name = "picBrick"
         picBrick.Size = New Size(145, 181)
