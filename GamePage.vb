@@ -1,4 +1,4 @@
-﻿Public Class Form1
+﻿Public Class GamePage
     Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
         HexTest.Show()
     End Sub
