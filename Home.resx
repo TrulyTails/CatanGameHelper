@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="PictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="$this.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAABkAAAAOECAIAAAB2L2r1AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        DAAACwwBP0AiyAAA/7JJREFUeF7snQd03Ma194e9SJQocnuv2M6i6t6SOE5/ceJ0pzqJk7wkX5KX3nt3
+        EQAACxEBf2RfkQAA/7JJREFUeF7snQd03Ma194e9SJQocnuv2M6i6t6SOE5/ceJ0pzqJk7wkX5KX3nt3
         4jjFTty7LauT3L7LJqr3aktW72LfSu6S+M5gdkEQl6RkCrRFB+f8Dg8Xi8UAMxeDuX/cuYOCtU4REZEZ
         IlDjIPgX2GcC9vgzBCxxesAjE2CNiYiIiIiIiIiIiIiI/HdyhY6Yr9o2Nf75jhnFVz2zIFhlIiIiQjET
         YhAXKAkJCyxxesAjE2CNiYiIiIiIiIiIiIiI/HcCPSYe0NV6TQSqnTOKf8HMIgpYIiIzCOxxBOl3WOCR

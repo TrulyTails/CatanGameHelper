@@ -31,9 +31,9 @@ Partial Class Home
         txtOrangePlayer = New TextBox()
         txtBluePlayer = New TextBox()
         txtRedPlayer = New TextBox()
-        PictureBox1 = New PictureBox()
         btnContinue = New Button()
-        CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
+        btnRules = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' Label4
@@ -132,32 +132,51 @@ Partial Class Home
         txtRedPlayer.Size = New Size(125, 34)
         txtRedPlayer.TabIndex = 9
         ' 
-        ' PictureBox1
-        ' 
-        PictureBox1.Dock = DockStyle.Fill
-        PictureBox1.Image = CType(resources.GetObject("PictureBox1.Image"), Image)
-        PictureBox1.Location = New Point(0, 0)
-        PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(1273, 770)
-        PictureBox1.SizeMode = PictureBoxSizeMode.StretchImage
-        PictureBox1.TabIndex = 18
-        PictureBox1.TabStop = False
-        ' 
         ' btnContinue
         ' 
+        btnContinue.Anchor = AnchorStyles.None
+        btnContinue.BackColor = Color.WhiteSmoke
         btnContinue.Font = New Font("Garamond", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        btnContinue.Location = New Point(565, 521)
+        btnContinue.Location = New Point(562, 519)
         btnContinue.Name = "btnContinue"
         btnContinue.Size = New Size(165, 54)
         btnContinue.TabIndex = 19
         btnContinue.Text = "Continue"
-        btnContinue.UseVisualStyleBackColor = True
+        btnContinue.UseVisualStyleBackColor = False
+        ' 
+        ' btnRules
+        ' 
+        btnRules.Anchor = AnchorStyles.None
+        btnRules.BackColor = Color.WhiteSmoke
+        btnRules.Font = New Font("Garamond", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnRules.Location = New Point(733, 531)
+        btnRules.Name = "btnRules"
+        btnRules.Size = New Size(105, 42)
+        btnRules.TabIndex = 20
+        btnRules.Text = "Rules"
+        btnRules.UseVisualStyleBackColor = False
+        ' 
+        ' btnExit
+        ' 
+        btnExit.Anchor = AnchorStyles.None
+        btnExit.BackColor = Color.WhiteSmoke
+        btnExit.Font = New Font("Garamond", 18F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnExit.Location = New Point(451, 531)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(105, 42)
+        btnExit.TabIndex = 21
+        btnExit.Text = "Exit"
+        btnExit.UseVisualStyleBackColor = False
         ' 
         ' Home
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
+        BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), Image)
+        BackgroundImageLayout = ImageLayout.Stretch
         ClientSize = New Size(1273, 770)
+        Controls.Add(btnExit)
+        Controls.Add(btnRules)
         Controls.Add(btnContinue)
         Controls.Add(Label4)
         Controls.Add(Label3)
@@ -167,11 +186,9 @@ Partial Class Home
         Controls.Add(txtOrangePlayer)
         Controls.Add(txtBluePlayer)
         Controls.Add(txtRedPlayer)
-        Controls.Add(PictureBox1)
         Name = "Home"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Home"
-        CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -184,6 +201,7 @@ Partial Class Home
     Friend WithEvents txtOrangePlayer As TextBox
     Friend WithEvents txtBluePlayer As TextBox
     Friend WithEvents txtRedPlayer As TextBox
-    Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents btnContinue As Button
+    Friend WithEvents btnRules As Button
+    Friend WithEvents btnExit As Button
 End Class
