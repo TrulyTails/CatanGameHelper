@@ -35,6 +35,9 @@ Partial Class GamePage
         picGrain = New PictureBox()
         txtRoll = New TextBox()
         lblRolledPrompt = New Label()
+        btnRoll = New Button()
+        lstRolls = New ListBox()
+        Button2 = New Button()
         CType(picBrick, ComponentModel.ISupportInitialize).BeginInit()
         CType(picOre, ComponentModel.ISupportInitialize).BeginInit()
         CType(picSheep, ComponentModel.ISupportInitialize).BeginInit()
@@ -44,7 +47,7 @@ Partial Class GamePage
         ' 
         ' Button1
         ' 
-        Button1.Location = New Point(706, 54)
+        Button1.Location = New Point(1167, 12)
         Button1.Name = "Button1"
         Button1.Size = New Size(94, 29)
         Button1.TabIndex = 0
@@ -57,7 +60,7 @@ Partial Class GamePage
         lblRedPlayer.AutoSize = True
         lblRedPlayer.BackColor = Color.IndianRed
         lblRedPlayer.Font = New Font("Garamond", 18F)
-        lblRedPlayer.Location = New Point(124, 63)
+        lblRedPlayer.Location = New Point(117, 63)
         lblRedPlayer.Name = "lblRedPlayer"
         lblRedPlayer.Size = New Size(92, 34)
         lblRedPlayer.TabIndex = 5
@@ -69,7 +72,7 @@ Partial Class GamePage
         lblBluePlayer.AutoSize = True
         lblBluePlayer.BackColor = Color.SteelBlue
         lblBluePlayer.Font = New Font("Garamond", 18F)
-        lblBluePlayer.Location = New Point(252, 63)
+        lblBluePlayer.Location = New Point(278, 63)
         lblBluePlayer.Name = "lblBluePlayer"
         lblBluePlayer.Size = New Size(92, 34)
         lblBluePlayer.TabIndex = 6
@@ -81,7 +84,7 @@ Partial Class GamePage
         lblOrangePlayer.AutoSize = True
         lblOrangePlayer.BackColor = Color.SandyBrown
         lblOrangePlayer.Font = New Font("Garamond", 18F)
-        lblOrangePlayer.Location = New Point(375, 63)
+        lblOrangePlayer.Location = New Point(442, 63)
         lblOrangePlayer.Name = "lblOrangePlayer"
         lblOrangePlayer.Size = New Size(92, 34)
         lblOrangePlayer.TabIndex = 7
@@ -93,7 +96,7 @@ Partial Class GamePage
         lblWhitePlayer.AutoSize = True
         lblWhitePlayer.BackColor = Color.Snow
         lblWhitePlayer.Font = New Font("Garamond", 18F)
-        lblWhitePlayer.Location = New Point(489, 63)
+        lblWhitePlayer.Location = New Point(593, 63)
         lblWhitePlayer.Name = "lblWhitePlayer"
         lblWhitePlayer.Size = New Size(92, 34)
         lblWhitePlayer.TabIndex = 8
@@ -155,6 +158,7 @@ Partial Class GamePage
         txtRoll.Anchor = AnchorStyles.None
         txtRoll.Font = New Font("Garamond", 18F)
         txtRoll.Location = New Point(602, 312)
+        txtRoll.MaxLength = 2
         txtRoll.Name = "txtRoll"
         txtRoll.Size = New Size(48, 41)
         txtRoll.TabIndex = 14
@@ -170,12 +174,43 @@ Partial Class GamePage
         lblRolledPrompt.TabIndex = 15
         lblRolledPrompt.Text = "Rolled"
         ' 
+        ' btnRoll
+        ' 
+        btnRoll.BackColor = Color.WhiteSmoke
+        btnRoll.Font = New Font("Garamond", 18F)
+        btnRoll.Location = New Point(579, 194)
+        btnRoll.Name = "btnRoll"
+        btnRoll.Size = New Size(90, 62)
+        btnRoll.TabIndex = 16
+        btnRoll.Text = "Roll"
+        btnRoll.UseVisualStyleBackColor = False
+        ' 
+        ' lstRolls
+        ' 
+        lstRolls.FormattingEnabled = True
+        lstRolls.Location = New Point(535, 596)
+        lstRolls.Name = "lstRolls"
+        lstRolls.Size = New Size(150, 104)
+        lstRolls.TabIndex = 17
+        ' 
+        ' Button2
+        ' 
+        Button2.Location = New Point(747, 596)
+        Button2.Name = "Button2"
+        Button2.Size = New Size(94, 50)
+        Button2.TabIndex = 18
+        Button2.Text = "see rolls"
+        Button2.UseVisualStyleBackColor = True
+        ' 
         ' GamePage
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.Silver
         ClientSize = New Size(1273, 770)
+        Controls.Add(Button2)
+        Controls.Add(lstRolls)
+        Controls.Add(btnRoll)
         Controls.Add(lblRolledPrompt)
         Controls.Add(txtRoll)
         Controls.Add(picGrain)
@@ -212,5 +247,8 @@ Partial Class GamePage
     Friend WithEvents picGrain As PictureBox
     Friend WithEvents txtRoll As TextBox
     Friend WithEvents lblRolledPrompt As Label
+    Friend WithEvents btnRoll As Button
+    Friend WithEvents lstRolls As ListBox
+    Friend WithEvents Button2 As Button
 
 End Class
